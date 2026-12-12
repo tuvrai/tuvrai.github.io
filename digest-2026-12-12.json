@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-12T08:00:00Z",
+  "date": "2026-12-12",
+  "articles": [
+    {
+      "title": "Zmiany w ustawie o podatku od nieruchomości od nowego roku",
+      "description": "Resort finansów opublikował ostateczne wyjaśnienia dotyczące nowych stawek oraz zasad rozliczania podatku od nieruchomości dla przedsiębiorców i osób prywatnych. Przepisy wchodzą w życie z początkiem nadchodzącego roku.",
+      "link": "https://www.gov.pl/web/finanse/podatek-od-nieruchomosci-zmiany",
+      "why_it_matters": "Wpływa bezpośrednio na domowe budżety oraz koszty prowadzenia działalności gospodarczej.",
+      "published_date": "2026-12-11"
+    },
+    {
+      "title": "Nowe przepisy dla lekarzy specjalistów weszły w fazę konsultacji",
+      "description": "Ministerstwo Zdrowia przedstawiło projekt nowelizacji ustawy o zawodach lekarza i lekarza dentysty. Zmiany dotyczą zasad odbywania rezydentur oraz odpowiedzialności zawodowej.",
+      "link": "https://www.gov.pl/web/zdrowie/konsultacje-projektu-ustawy-lekarze",
+      "why_it_matters": "Określa nowe ramy prawne i warunki pracy dla kadry medycznej w Polsce.",
+      "published_date": "2026-12-10"
+    },
+    {
+      "title": "Katowice: Rozbudowa systemu Trasy Średnicowej i nowe parkingi P&R",
+      "description": "Miasto ogłosiło przetarg na kolejny etap skomunikowania osiedli z centrum oraz budowę nowych węzłów przesiadkowych. Inwestycja ma na celu zmniejszenie ruchu samochodowego w śródmieściu.",
+      "link": "https://www.katowice.eu/dla-mieszkańca/aktualności/rozbudowa-infrastruktury-drogowej",
+      "why_it_matters": "Zmieni codzienne dojazdy do pracy dla mieszkańców Katowic i aglomeracji.",
+      "published_date": "2026-12-11"
+    },
+    {
+      "title": "Tychy inwestują w zieloną energię: Nowe farmy fotowoltaiczne dla zasobów komunalnych",
+      "description": "Tyskie Towarzystwo Budownictwa Społecznego rozpoczęło montaż instalacji fotowoltaicznych na dachach budynków mieszkalnych. Ma to na celu ograniczenie podwyżek cen energii dla lokatorów.",
+      "link": "https://umtychy.pl/artykul/5000/zielona-energia-w-tyfych",
+      "why_it_matters": "Może przełożyć się na niższe rachunki za prąd i ogrzewanie w budynkach komunalnych.",
+      "published_date": "2026-12-09"
+    },
+    {
+      "title": "EU Economy: New fiscal rules agreed by member states",
+      "description": "European Union finance ministers have finalized the implementation framework for the updated stability and growth pact. The regulations set medium-term debt reduction paths for participating countries.",
+      "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eu-fiscal-rules-agreement/",
+      "why_it_matters": "Sets the macroeconomic boundaries affecting inflation, interest rates, and public spending across the EU.",
+      "published_date": "2026-12-10"
+    },
+    {
+      "title": "US-Europe Trade Dialogue: Semiconductor supply chain resilience",
+      "description": "Representatives from the United States and the European Union met in Brussels to review joint semiconductor manufacturing initiatives. Both sides agreed on further cooperation to secure critical electronic components.",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1234",
+      "why_it_matters": "Directly impacts technology availability, pricing, and industrial stability in Europe.",
+      "published_date": "2026-12-11"
+    },
+    {
+      "title": "Psychology Research: Impact of digital minimalism on cognitive focus",
+      "description": "A comprehensive study published in the Journal of Applied Psychology highlights how structured reductions in smartphone notifications improve sustained attention spans. Participants showed measurable gains in productivity after four weeks.",
+      "link": "https://www.apa.org/news/press/releases/2026/12/digital-minimalism-focus",
+      "why_it_matters": "Provides evidence-based strategies for improving personal daily focus in a hyper-connected world.",
+      "published_date": "2026-12-08"
+    },
+    {
+      "title": "Medical Breakthrough: Novel biomarker test for early detection of metabolic disorders",
+      "description": "Researchers have validated a blood-based biomarker panel that identifies pre-diabetic states months earlier than standard glucose tests. The methodology is slated for clinical trial adoption next year.",
+      "link": "https://www.nature.com/articles/s41591-026-xxxx",
+      "why_it_matters": "Represents a significant preventive healthcare advancement for managing metabolic diseases.",
+      "published_date": "2026-12-09"
+    },
+    {
+      "title": "Ceny żywności w Polsce: Najnowszy raport i prognozy na nadchodzący kwartał",
+      "description": "Główny Urząd Statystyczny opublikował dane dotyczące koszyka zakupowego. Stabilizacja cen niektórych artykułów rolno-spożywczych spotyka się z dalszym wzrostem kosztów usług.",
+      "link": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/informacje-o-scenach-towarow-i-uslug",
+      "why_it_matters": "Pozwala oszacować codzienne wydatki na artykuły pierwszej potrzeby.",
+      "published_date": "2026-12-11"
+    },
+    {
+      "title": "China-Europe Business: New logistics corridors bypass traditional maritime routes",
+      "description": "Freight operators report an increase in rail cargo volumes moving through the Middle Corridor connecting China to European markets via Central Asia. Transit times have decreased following infrastructure upgrades.",
+      "link": "https://www.reuters.com/world/china/eu-middle-corridor-logistics-2026-12-10/",
+      "why_it_matters": "Affects supply chain reliability and import costs for goods originating in Asia.",
+      "published_date": "2026-12-10"
+    }
+  ]
+}
